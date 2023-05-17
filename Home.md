@@ -1,13 +1,14 @@
 Welcome to the pharo-sdl-experiments wiki!
 
-This repo extends Pharo's SDL2 FFI bindings with some method extensions and classes in the SDLExperiments-FFI package.
+This repository has a collection of experiments around "layer composition" in Pharo FFI bindings to SDL2 library.
+The 'SDLExperiments-FFI' package contains improvements to regular Pharo 11's SDL2 bindings.
 
 
 ## Running
 
-First, you should use the README's snippet to load the code in a fresh Pharo image.
+First, you should use the README's snippet to load the code in a fresh Pharo 11 image.
 
-Tips to see the experiments:
+Then:
 
 Demos with benchmarks:
 - Browse subclasses of `BenchmarkingDemo` and evaluate scripts in both instance- and class-side. Open Transcript to check printed benchmark outputs.
