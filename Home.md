@@ -13,15 +13,18 @@ As a reference, members of "lse-openbloc" mailing-list can read "Tests with SDL2
 
 ## Running
 
-First, you should use the README's snippet to load the code in a fresh Pharo 11 image.
+First, you should use the README's snippet to load the code in a fresh Pharo 11 image. Then:
 
-Then:
+### Demos with benchmarks
 
-### Demos with benchmarks:
-- Browse subclasses of `BenchmarkingDemo` and evaluate scripts in both instance- and class-side. Open Transcript to check printed benchmark outputs.
+Browse subclasses of `BenchmarkingDemo` and evaluate scripts in both instance- and class-side. Open Transcript to check printed benchmark outputs.
 
-### Demos with focus on interaction:
+### Demos with focus on interaction
+
 In a bash-like command-line, do any of:
-- `./pharo Pharo.image eval --no-quit "SceneDragAndDropDemo new open"` and draw with your mouse cursor the square from a window to another.
-- `./pharo Pharo.image eval --no-quit "ScenePositionDemo new open"` and use the arrow keys and mouse wheel to move the square with sub-pixel precision. There are extra options to start the window with a non-default SDL2 backend, to see variations in your system.
+
+SceneDragAndDropDemo: `./pharo Pharo.image eval --no-quit "SceneDragAndDropDemo new open"` and draw with your mouse cursor the square from a window to another. They key of this demo is doing a proof-of-concept of custom cursors in a drag&drop scenario between OS windows, multi-platform.
+
+ScenePositionDemo: `./pharo Pharo.image eval --no-quit "ScenePositionDemo new open"` and use the arrow keys and mouse wheel to move the square with sub-pixel precision. There are extra options to start the window with a non-default SDL2 backend, to see variations in your system. The key of this demo is doing a proof-of-concept of how do look of SDL_Textures on sub-pixel copy (it can look bad).
+
 You can use control+q to quit the process.
