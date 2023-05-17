@@ -3,6 +3,14 @@ Welcome to the pharo-sdl-experiments wiki!
 This repository has a collection of experiments around "layer composition" in Pharo FFI bindings to SDL2 library.
 The 'SDLExperiments-FFI' package contains improvements to regular Pharo 11's SDL2 bindings.
 
+As a reference, members of "lse-openbloc" mailing-list can read "Tests with SDL2 atlas" thread (beginning of 2023).
+Some videos from that thread:
+- https://www.youtube.com/watch?v=S9hbx0-SOTg
+- https://www.youtube.com/watch?v=t2Csc47EcpE
+- https://www.youtube.com/watch?v=kbXim5OY9sQ
+- https://www.youtube.com/watch?v=1j-0T3HVcFY
+- https://www.youtube.com/watch?v=m0fpCBOM3bU
+
 
 ## Running
 
