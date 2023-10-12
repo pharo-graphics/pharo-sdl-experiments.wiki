@@ -15,7 +15,7 @@ As a reference, members of "lse-openbloc" mailing-list can read "Tests with SDL2
 
 ## Running
 
-First, you should use the README's snippet to load the code in a fresh Pharo 11 image. Then:
+First, you should use the README's snippet to load the code in a fresh Pharo image. Then follow next subsections.
 
 ### Demos with benchmarks
 
