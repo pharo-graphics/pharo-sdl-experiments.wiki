@@ -25,8 +25,17 @@ Browse subclasses of `BenchmarkingDemo` and evaluate scripts in both instance- a
 
 In a bash-like command-line, do any of:
 
-SceneDragAndDropDemo: `./pharo Pharo.image eval --no-quit "SceneDragAndDropDemo new open"` and draw with your mouse cursor the square from a window to another. They key of this demo is doing a proof-of-concept of custom cursors in a drag&drop scenario between OS windows, multi-platform.
+**SceneDragAndDropDemo**: `./pharo Pharo.image eval --no-quit "SceneDragAndDropDemo new open"` and draw with your mouse cursor the square from a window to another. They key of this demo is doing a proof-of-concept of custom cursors in a drag&drop scenario between OS windows, multi-platform.
 
-ScenePositionDemo: `./pharo Pharo.image eval --no-quit "ScenePositionDemo new open"` and use the arrow keys and mouse wheel to move the square with sub-pixel precision. There are extra options to start the window with a non-default SDL2 backend, to see variations in your system. The key of this demo is doing a proof-of-concept of how do look of SDL_Textures on sub-pixel copy (it can look bad).
+![DragDropCursorsDemo](https://github.com/user-attachments/assets/2cdbcd6e-6f66-408d-a167-f915910a7168)
+
+**SceneResizingDemo**: `./pharo Pharo.image eval --no-quit "SceneResizingDemo new open"` and drag the window border.
+
+![FixedResize](https://github.com/user-attachments/assets/f81ef224-b520-464d-9647-b93a13386ac8)
+
+**ScenePositionDemo**: `./pharo Pharo.image eval --no-quit "ScenePositionDemo new open"` and use the arrow keys and mouse wheel to move the square with sub-pixel precision. There are extra options to start the window with a non-default SDL2 backend, to see variations in your system. The key of this demo is doing a proof-of-concept of how do look of SDL_Textures on sub-pixel copy (it can look bad).
+
+![PositionDemo](https://github.com/user-attachments/assets/c83f7e36-66d9-47a5-affb-4b8b18a3c801)
+
 
 You can use control+q to quit the process.
