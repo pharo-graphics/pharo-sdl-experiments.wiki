@@ -31,7 +31,7 @@ In a bash-like command-line, do any of:
 
 **SceneResizingDemo**: `./pharo Pharo.image eval --no-quit "SceneResizingDemo new open"` and drag the window border.
 
-![FixedResize](https://github.com/user-attachments/assets/f81ef224-b520-464d-9647-b93a13386ac8)
+![WinFixed](https://github.com/user-attachments/assets/45aaee8c-8bcd-43ed-9b7e-320228a02b17)
 
 **ScenePositionDemo**: `./pharo Pharo.image eval --no-quit "ScenePositionDemo new open"` and use the arrow keys and mouse wheel to move the square with sub-pixel precision. There are extra options to start the window with a non-default SDL2 backend, to see variations in your system. The key of this demo is doing a proof-of-concept of how do look of SDL_Textures on sub-pixel copy (it can look bad).
 
