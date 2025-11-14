@@ -17,11 +17,6 @@ As a reference, members of "lse-openbloc" mailing-list can read "Tests with SDL2
 
 First, you should use the README's snippet to load the code in a fresh Pharo image. Then follow next subsections.
 
-### Benchmarks
-
-Evaluate `SDL2TextureUpdateBench run` and watch output in terminal.
-Alternatively you can do it headless, from terminal: `./pharo Pharo.image eval "SDL2TextureUpdateBench run"`.
-
 ### Demos with benchmarks
 
 Browse subclasses of `BenchmarkingDemo` and evaluate scripts in both instance- and class-side. Open Transcript to check printed benchmark outputs.
@@ -44,3 +39,17 @@ In a bash-like command-line, do any of:
 
 
 You can use control+q to quit the process.
+
+
+### Headless benchmark
+
+Evaluate `SDL2TextureUpdateBench run` and watch output in terminal.
+Alternatively you can do it headless, from terminal: `./pharo Pharo.image eval "SDL2TextureUpdateBench run"`.
+
+The output consists of a table with rows such as this:
+```
+opengl      STREAM  512.00 MB  4096@4096    sum:  5.85  4.88 32.59    pre:  0.02  0.01  0.06    cairo:  5.82  4.86 32.57    update:  0.01  0.00  0.04
+```
+Where, e.g. `sum:  5.85  4.88 32.59` corresponds to average, min and max number of milliseconds measured to update a `SDL_Texture` with the specified size. The mentioned sum is broken down by the next grouped values (`pre`, `cairo` and `update` are the 3 steps to update the texture). 
+
+You can follow the instructions in [this wiki page](https://github.com/pharo-graphics/Alexandrie/blob/dev/doc/4-Dependencies.md) to create a vm with other libraries.
