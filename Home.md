@@ -50,6 +50,8 @@ The output consists of a table with rows such as this:
 ```
 opengl      STREAM  512.00 MB  4096@4096    sum:  5.85  4.88 32.59    pre:  0.02  0.01  0.06    cairo:  5.82  4.86 32.57    update:  0.01  0.00  0.04
 ```
-Where, e.g. `sum:  5.85  4.88 32.59` corresponds to average, min and max number of milliseconds measured to update a `SDL_Texture` with the specified size. The mentioned sum is broken down by the next grouped values (`pre`, `cairo` and `update` are the 3 steps to update the texture). 
+Where:
+- `STREAM` indicates that the `SDL_Texture` was created with as a SDL2 STREAMING texture (it could be STATIC, too)
+- `sum:  5.85  4.88 32.59` corresponds to average, min and max number of milliseconds measured to update a `SDL_Texture` with the specified size. The mentioned sum is broken down by the next grouped values (`pre`, `cairo` and `update` are the 3 steps to update the texture). 
 
-You can follow the instructions in [this wiki page](https://github.com/pharo-graphics/Alexandrie/blob/dev/doc/4-Dependencies.md) to create a vm with other libraries.
+Tip: Follow the instructions in [this wiki page](https://github.com/pharo-graphics/Alexandrie/blob/dev/doc/4-Dependencies.md) to create a vm with other libraries.
