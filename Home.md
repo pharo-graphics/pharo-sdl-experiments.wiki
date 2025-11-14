@@ -20,6 +20,7 @@ First, you should use the README's snippet to load the code in a fresh Pharo ima
 ### Benchmarks
 
 Evaluate `SDL2TextureUpdateBench run` and watch output in terminal.
+Alternatively you can do it headless, from terminal: `./pharo Pharo.image eval "SDL2TextureUpdateBench run"`.
 
 ### Demos with benchmarks
 
