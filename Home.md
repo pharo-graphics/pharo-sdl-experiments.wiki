@@ -17,6 +17,10 @@ As a reference, members of "lse-openbloc" mailing-list can read "Tests with SDL2
 
 First, you should use the README's snippet to load the code in a fresh Pharo image. Then follow next subsections.
 
+### Benchmarks
+
+Evaluate `SDL2TextureUpdateBench run` and watch output in terminal.
+
 ### Demos with benchmarks
 
 Browse subclasses of `BenchmarkingDemo` and evaluate scripts in both instance- and class-side. Open Transcript to check printed benchmark outputs.
